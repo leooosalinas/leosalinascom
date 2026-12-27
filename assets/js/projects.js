@@ -595,7 +595,7 @@ function renderProjects() {
                     <span>${location}</span>
                     ${tags.map(tag => `<span>${tag}</span>`).join("")}
                 </p>
-                <h3><a ${hrefAttribute} ${newTabAttributes}>${title}</a></h3>
+                <h2><a ${hrefAttribute} ${newTabAttributes}>${title}</a></h2>
                 <p class="project-description"><a ${hrefAttribute} ${newTabAttributes}>${description}</a></p>
             </article>
         `;
